@@ -29,7 +29,7 @@ dependencies = [
     "fastmcp>=1.0",
     
     # Google AI Platform Dependencies (for StandardizedAgentBase)
-    "google-adk>=1.0.0",
+    "google-adk>=2.5.0",
     
     # Core Python Dependencies
     "httpx>=0.28.1",

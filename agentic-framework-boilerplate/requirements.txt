@@ -9,7 +9,7 @@ jsonschema>=4.0.0
 nest-asyncio>=1.6.0
 
 # Agent framework
-google-adk>=1.0.0  # For StandardizedAgentBase
+google-adk>=2.5.0  # For StandardizedAgentBase
 mcp[cli]>=1.5.0   # Model Context Protocol
 fastmcp>=1.0      # Fast MCP implementation
 
